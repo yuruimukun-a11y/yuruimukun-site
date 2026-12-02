@@ -622,8 +622,8 @@
     // 最後は逢魔時のピアノ版を余韻として置く。
     uta: [
       "nekosanka","nekosan wa sugoi-uta","run","breakbeats","manji","dum-di-ka-dum-dum",
-      "jibungajibunzyanainonara","oumagadoki","wasure-oto","mujun-sanka","yoku",
-      "owatte-hajimatte","namaenomama","onnrei","hai","oumagadoki-piano"
+      "jibungajibunzyanainonara","oumagadoki","wasure-oto","mujun-sanka","yoku","owatte-hajimatte",
+      "namaenomama","onnrei","hai","pado-pado-parade","oumagadoki-piano"
     ],
     all: null  // nullの場合は全曲を名前順で表示
   };
