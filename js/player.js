@@ -594,6 +594,14 @@
       genre: "vocaloid",
       description: "「ぱどぱど、ぱっぱらぱど」。口唱歌が弾ける、初音ミク歌唱のハロウィンのボカロ曲です。ベルが鳴るたびに色も景色も増えていく、にぎやかなパレードの歌。意味のない言葉の響きそのものが主役の一曲です。",
       src: "https://pub-d7bcb1d667eb4d02a8c23a3291df3129.r2.dev/tracks/pado-pado-parade/playlist.m3u8",
+    },
+    {
+      id: "out-of-world",
+      title: "アウトオブワールド",
+      artist: "yuruimukun",
+      genre: "vocaloid",
+      description: "境界線を越えた先の、まだ触れない場所へ。初音ミクの歌声が重なるロックナンバーです。",
+      src: "https://pub-d7bcb1d667eb4d02a8c23a3291df3129.r2.dev/tracks/out-of-world/playlist.m3u8",
     },];
 
   // Single track mode for individual track pages
@@ -605,7 +613,7 @@
   // メインプレイリスト定義（ランキング順）
   const MAIN_LISTS = {
     lofi: ["picnic","ie-cafe","neko-cafe","umi-cafe","oyasumi","tomoshibi","kitsuneko-zoku"],
-    normal: ["akan","nekosanka","oumagadoki","chirizakura","awafuki","komebattle","neko car","reverth going back","band CatsF","sakana","atawo","SUNMA","acid","kitsune-punk","oumagadoki-piano","furikaeru","namaenomama","minatomati","mizutabi","dancing-nekos","amazon","dum-di-ka-dum-dum","pado-pado-parade"],
+    normal: ["akan","nekosanka","oumagadoki","chirizakura","awafuki","komebattle","neko car","reverth going back","band CatsF","sakana","atawo","SUNMA","acid","kitsune-punk","oumagadoki-piano","furikaeru","namaenomama","minatomati","mizutabi","dancing-nekos","amazon","dum-di-ka-dum-dum","pado-pado-parade","out-of-world"],
     timeline: [
       "mujun-sanka","awafuki","battle","oumagadoki","wasure-oto","band CatsF","SUNMA","chirizakura",
       "furikaeru","reverth going back","komebattle","odoro-","yabimi","atawo","antinomy day","nekokan",
@@ -615,7 +623,8 @@
       "MIKAN NEKOSAN","halloween-okataduke","owatte-hajimatte","onnrei","yugudorasiru-1","yugudorasiru-2","yugudorasiru-3","yuruimukun-beat1",
       "yuruimukun-beat2","travel-manul-nekosan","negai","meow","jibungajibunzyanainonara","manji","nekosan wa sugoi-uta","nekosanka",
       "hai","oumagadoki-piano","sun-cafe","kitsune-punk","kitsuneko-zoku","breakbeats","run","wakeup-nekosan",
-      "marina","namaenomama","minatomati","mizutabi","dancing-nekos","amazon","dum-di-ka-dum-dum","pado-pado-parade"
+      "marina","namaenomama","minatomati","mizutabi","dancing-nekos","amazon","dum-di-ka-dum-dum","pado-pado-parade",
+      "out-of-world"
     ],
     // 歌もの。ジャンル uta と vocaloid（ジャンル絞り込みUIが「歌もの」として束ねている2つ）の全曲。
     // 前半がゆるいむくん本人の歌、後半が初音ミク。歌い手が途中で行き来しないようまとめてある。
@@ -623,7 +632,7 @@
     uta: [
       "nekosanka","nekosan wa sugoi-uta","run","breakbeats","manji","dum-di-ka-dum-dum",
       "jibungajibunzyanainonara","oumagadoki","wasure-oto","mujun-sanka","yoku","owatte-hajimatte",
-      "namaenomama","onnrei","hai","pado-pado-parade","oumagadoki-piano"
+      "namaenomama","onnrei","hai","pado-pado-parade","out-of-world","oumagadoki-piano"
     ],
     all: null  // nullの場合は全曲を名前順で表示
   };
